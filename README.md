@@ -10,40 +10,6 @@
 -   Peeters, R., Steiner, A. and Bizer, C. (2025). Entity matching using large language models. In Proceedings 28th International Conference on Extending Database Technology (EDBT 2025), Barcelona, Spain, March 25-March 28 (pp. 529–541). OpenProceedings.org: Konstanz.
 -   Steiner, A., Peeters, R. and Bizer, C. (2024). Fine-tuning Large Language Models for Entity Matching. arXiv preprint arXiv:2409.08185. 
 
-### Languages and Tools
-
-<p align="left">
-  <a href="https://code.visualstudio.com/">
-    <img src="https://skillicons.dev/icons?i=vscode" />
-  </a>
-  <a href="https://www.python.org">
-    <img src="https://skillicons.dev/icons?i=python" />
-  </a>
-  <a href="https://www.tensorflow.org">
-    <img src="https://skillicons.dev/icons?i=tensorflow" />
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://skillicons.dev/icons?i=typescript" />
-  </a>
-  <a href="https://react.dev/">
-    <img src="https://skillicons.dev/icons?i=react" />
-  </a>
-  <a href="https://git-scm.com">
-    <img src="https://skillicons.dev/icons?i=git" />
-  </a>
-  <a href="https://pytorch.org/">
-    <img src="https://skillicons.dev/icons?i=pytorch" />
-  </a>
-  <a href="https://www.docker.com/">
-    <img src="https://skillicons.dev/icons?i=docker" />
-  </a>
-  <a href="https://www.postgresql.org/">
-    <img src="https://skillicons.dev/icons?i=postgres" />
-  </a>
-  <a href="https://www.mongodb.com/">
-    <img src="https://skillicons.dev/icons?i=mongodb" />
-  </a>
-</p>
 
 ### Research Projects
 
